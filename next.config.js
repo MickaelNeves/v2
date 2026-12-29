@@ -1,7 +1,8 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   images: {
-    domains: ["media.graphassets.com"],
+    path: process.env.NETLIFY === "true" ? "/.netlify/images" : "/_next/image",
+    domains: ["eu-central-1-shared-euc1-02.graphassets.com"],
   },
 };
 

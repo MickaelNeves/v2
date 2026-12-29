@@ -1,0 +1,5 @@
+[build.environment]
+  DISABLE_IPX = "true"
+
+[images]
+  remote_images = ['https://eu-central-1-shared-euc1-02\.graphassets\.com/AtSsob90SeCfOJlpLd442z/.*']
