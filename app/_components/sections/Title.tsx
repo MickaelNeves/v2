@@ -1,6 +1,5 @@
 import Link from "next/link";
 import Image from "next/image";
-import CustomLink from "../CustomLink";
 import { socialData } from "@/app/config";
 
 const Title = () => {
@@ -19,12 +18,7 @@ const Title = () => {
       <p className="max-w-xs text-blue-500">
         I build products and deliver top-notch user experiences.
       </p>
-      <div className="my-6 md:mt-20 flex-1">
-        <CustomLink link="/recommendations.pdf" newTab={false}>
-          Recommendations
-        </CustomLink>
-      </div>
-      <div className="flex items-center gap-6">
+      <div className="mt-6 flex items-center gap-6 md:mt-auto">
         {socialData.map((social) => (
           <a
             key={social.name}
